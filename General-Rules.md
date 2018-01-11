@@ -4,3 +4,5 @@
 * We will not be allowing animated emojis to avoid any issues they can cause, please use gifs sparingly.
 * Please include text description of any images you post.
 * Keep messages on topic for the channel you are in. If someone asks you to move an off-topic conversation, please do so. Note that you can always leave a public channel and come back to it later if an on-topic conversation ever gets to be too much for you.
+
+These rules will be edited and updated as necessary. Slack members will be notified of any major changes through #_announcements.
