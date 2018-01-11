@@ -1,0 +1,3 @@
+The Disabled in Tech Slack understands that defining what is a disability is a complicated and controversial topic. We therefore are actually not going to do so. If _you feel that you have a disability_ or that _you have had a disability and are still being affected by it_, whether it is related to your physical or mental health, you are eligible to join.
+
+You do not have to be considered disabled by your government, getting any disability assistance, or anything else similar to 'qualify', as how complicated (and expensive) these processes can be vary from country to country and what is or isn't considered a disability by individual countries can also vary.
