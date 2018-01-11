@@ -1,0 +1,1 @@
+Breaking the general rules will result in, depending on the nature of the violation, a comment in the channel or a direct message from a mod. More actions may be taken for repeat offenders.
