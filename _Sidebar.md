@@ -3,9 +3,9 @@
 ## CoC & Rules
 * [General Rules](https://github.com/lmdragun/disabledintech/wiki/General-Rules)
 * [Code of Conduct](https://github.com/lmdragun/disabledintech/wiki/Code-of-Conduct)
-* [Reporting Violations](https://github.com/lmdragun/disabledintech/wiki/Reporting-Violations)
 * [Breaking the Rules](https://github.com/lmdragun/disabledintech/wiki/Breaking-the-Rules)
 * [CoC Violations](https://github.com/lmdragun/disabledintech/wiki/CoC-Violations)
+* [Reporting Violations](https://github.com/lmdragun/disabledintech/wiki/Reporting-Violations)
 ## Slack
 * [About the Slack](https://github.com/lmdragun/disabledintech/wiki/About-the-Slack)
 * [Channels](https://github.com/lmdragun/disabledintech/wiki/Channels)
