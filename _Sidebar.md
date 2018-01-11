@@ -3,7 +3,7 @@
 ## Slack
 * [About the Slack](https://github.com/lmdragun/disabledintech/wiki/About-the-Slack)
 * [Channels](https://github.com/lmdragun/disabledintech/wiki/Channels)
-* [Moderators] (https://github.com/lmdragun/disabledintech/wiki/Moderators)
+* [Moderators](https://github.com/lmdragun/disabledintech/wiki/Moderators)
 * [Technical Issues](https://github.com/lmdragun/disabledintech/wiki/Technical-Issues)
 * [Membership](https://github.com/lmdragun/disabledintech/wiki/Membership)
 ## CoC & Rules
