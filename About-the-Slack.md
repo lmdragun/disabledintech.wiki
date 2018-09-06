@@ -9,3 +9,5 @@ Slack is a real-time messenger app that allows for channels (chat rooms around s
 > *doesn't work
 
 * The free-to-use version has a limited amount of space and messages will be deleted, so if there's anything important that you might need later on, please make note of it elsewhere.
+
+If you have questions, you can email disabledintech@gmail.com.
